@@ -1,10 +1,9 @@
 
-
-`"jmx": {`
-    `"textures": {`
-    `},`
-    `"materials": {`
-    `}`
-`}`
+```json
+"jmx": {
+    "textures": { },
+    "materials": { }
+}
+```
 
 
