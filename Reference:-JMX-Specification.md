@@ -28,4 +28,39 @@ Textures are included in the `imx` or `frex` elements via the `textures` tag.  U
 
 If `imx` and `frex` elements are both present, only one of them will be loaded. If a FREX-compliant renderer is active, the `frex` textures will be used.  Otherwise the textures in the `imx` element will apply.
 
-Note that a vanilla `textures` element at the root level is *not* overriden by the `imx` and `frex` blocks.  This avoids compatibility problems with parent/child vanilla models that may still depend on the vanilla textures.  For this reason, texture reference names within a block (names that are meant to be used with a # prefix) should be different from their vanilla counterparts. 
+Note that a vanilla `textures` element at the root level is *not* overriden by the `jmx` and `frex` blocks.  This avoids compatibility problems with parent/child vanilla models that may still depend on the vanilla textures.  For this reason, texture reference names within a block (names that are meant to be used with a # prefix) should be different from their vanilla counterparts. 
+
+### Materials
+Materials operate much like textures, but instead define a [RenderMaterial](https://grondag.github.io/renderosity/fabric-api-javadoc/net/fabricmc/fabric/api/renderer/v1/material/RenderMaterial.html) to be associated with one or more faces.
+
+Like textures, a `materials` element can occur inside both the `jmx` and `frex` elements. When a FREX renderer is active, the materials in the `frex` element will be used instead of the materials inside the `jmx` element. 
+
+A material value can be defined three ways:
+
+#### Parent Material Reference 
+As with textures, materials can reference materials defined in a parent model, using the `#` prefix.
+
+```json
+"materials": {
+    "jmx_mat_down": "#jmx_mat_all",
+    "jmx_mat_up": "#jmx_mat_all",
+    "jmx_mat_north": "#jmx_mat_all",
+    "jmx_mat_east": "#jmx_mat_all",
+    "jmx_mat_south": "#jmx_mat_all",
+    "jmx_mat_west": "#jmx_mat_all"
+}
+```
+
+#### Material Properties
+Materials can be defined by directly specifying RenderMaterial attributes. 
+```json
+"materials": {
+    "jmx_mat_all": {
+        "layer0": "cutout_mipped",
+        "layer1": "cutout_mipped",
+        "emissive1": true,
+        "ambient_occlusion1": false,
+        "diffuse1": false
+    }
+}
+```
