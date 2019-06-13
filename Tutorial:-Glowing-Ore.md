@@ -1,3 +1,5 @@
+WORK IN PROGRES...
+
 ### assets/minecraft/models/block/redstone_ore.json
 ```json
 {
