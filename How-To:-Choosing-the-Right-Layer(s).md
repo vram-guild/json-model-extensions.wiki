@@ -10,6 +10,5 @@ Layer | Description
 --- | ---
 `solid` | Description goes here
 `cutout` | Description goes here
-`mipped-cutout` | Description goes here
+`cutout_mipped` | Description goes here
 `translucent` | Description goes here
-
