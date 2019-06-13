@@ -1,3 +1,4 @@
+# Intro
 Normally, the texture blending mode (solid, cutout, cutout-mipped or translucent) is determined for the entire model by the type of block. JMX, thanks to the [Fabric Rendering API](https://github.com/grondag/renderosity/wiki/Rendering-Mods-and-Libraries#fabric-rendering-api), allows every quad to be assigned a different "layer" that overrides the block-level mode.  
 
 > **Developer Notes**:
@@ -5,13 +6,16 @@ Normally, the texture blending mode (solid, cutout, cutout-mipped or translucent
 
 JMX also enables faces with two sprites and each sprite can have a different layer.  This is often useful for overlay and partial emissive effects. More information on this feature is available [here](https://github.com/grondag/json-model-extensions/wiki/Understanding:-Multi-Sprite-Faces).
 
+# Layer Choices
 Minecraft offers four layers to choose from, described in the table below.
-
-> **Alpha What?**: For a brief explanation of alpha channel, consult [this article (quora.com)](https://www.quora.com/What-exactly-is-an-alpha-channel-in-an-image).
 
 Layer | Alpha Channel Meaning | Use For
 --- | --- | ---
-`solid` | Ignored | Blocks or quads that are fully opaque, with no holes or translucency. 
-`cutout` | Sprite pixels with alpha < 0.5 are not rendered. ("cut out") | Description goes here
-`cutout_mipped` | Sprite pixels with alpha < 0.5 are not rendered. ("cut out") | Description goes here
+`solid` | Ignored | Faces that are fully opaque, with no holes or translucency. 
+`cutout` | Sprite pixels with alpha < 0.5 are not rendered. ("cut out") | Faces with visible holes.  The visible and clear areas should ideally be at least 2 pixels wide and have clean lines.
+`cutout_mipped` | Sprite pixels with alpha < 0.5 are not rendered. ("cut out") | Faces with visible holes. Use when the visible or clear areas are small (1 pixel) and/or irregular.  This will prevent "moire" effects. 
 `translucent` | Sprite pixels are blended with background to appear translucent. Alpha = 0 is invisible, and alpha = 1 appears fully opaque solid, with values in between appearing more or less opaque. | Description goes here
+
+> **Alpha What?**: For a brief explanation of alpha channel, consult [this article (quora.com)](https://www.quora.com/What-exactly-is-an-alpha-channel-in-an-image).
+
+> **Moire? Mipmap?**: Wikipedia [has the answers](https://en.wikipedia.org/wiki/Mipmap).
