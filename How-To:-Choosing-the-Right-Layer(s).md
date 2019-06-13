@@ -5,10 +5,11 @@ Normally, the texture blending mode (solid, cutout, cutout-mipped or translucent
 
 JMX also enables faces with two sprites and each sprite can have a different layer.  This is often useful for overlay and partial emissive effects. More information on this feature is available [here](https://github.com/grondag/json-model-extensions/wiki/Understanding:-Multi-Sprite-Faces).
 
+Minecraft offers four layers to choose from, described in the table below.
 
-Layer | Description
---- | ---
-`solid` | Description goes here
-`cutout` | Description goes here
-`cutout_mipped` | Description goes here
-`translucent` | Description goes here
+Layer | Alpha Channel Meaning | Use For
+--- | --- | ---
+`solid` | Ignored | Blocks or quads that are fully opaque, with no holes or translucency. 
+`cutout` | Sprite pixels with alpha < 0.5 are not rendered. ("cut out") | Description goes here
+`cutout_mipped` | Sprite pixels with alpha < 0.5 are not rendered. ("cut out") | Description goes here
+`translucent` | Sprite pixels are blended with background to appear translucent. Alpha = 0 is invisible, and alpha = 1 appears fully opaque solid, with values in between appearing more or less opaque. | Description goes here
