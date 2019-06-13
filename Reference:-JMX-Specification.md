@@ -38,7 +38,7 @@ Like textures, a `materials` element can occur inside both the `jmx` and `frex` 
 A material value can be defined three ways:
 
 #### Parent Material Reference 
-As with textures, materials can reference materials defined in a parent model, using the `#` prefix.
+As with textures, materials can reference materials to be defined in a child model, using the `#` prefix.
 
 ```json
 "materials": {
