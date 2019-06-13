@@ -29,7 +29,7 @@ Because of this inconsistency, JMX operates different depending on which rendere
 * **Canvas**: JMX emits a single quad with a material that includes information for both sprites.  
 
 ### Implications
-Generally, this works fine.  However, Quad Transformers (not yet supported) running on Indigo will not be able to identify different sprite layers using the `spriteIndex` parameter.  (SpriteIndex will always be 0.)  Similarly, tag and colorIndex will always be the same.
+Generally, this works fine.  However, Quad Transformers (work-in-progress feature) running on Indigo will not be able to identify different sprite layers using the `spriteIndex` parameter.  (SpriteIndex will always be 0.)  Similarly, tag and colorIndex will always be the same.
 
 This limitation is important for something like a connected textures quad transformer that needs to alter only one  sprite layer.
 
