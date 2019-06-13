@@ -1,5 +1,5 @@
 # What
-JMX allows you to define faces with two sprites.  The two sprites share the same geometry, colorIndex, and tag value, but uv coordinates, color and lighting can be different.
+JMX enables face definitions with two sprites.  The two sprites share the same geometry, colorIndex, and tag value, but uv coordinates, color and lighting can be different.
 
 This feature is ideal for borders and decals. Implementing something like a "glowing ore" block becomes very simple. Dual textures can make models that employ colorized greyscale textures appear less "flat" by adding a detail overlay with a contrasting color.  Creative model artists will find other uses beyond these.
 
@@ -9,7 +9,7 @@ This feature is ideal for borders and decals. Implementing something like a "glo
 # Why
 These same effects can be achieved by specifying faces twice. So why have this feature at all?  There are several reasons:
 
-1. Model specification is more concise - you only specify the geometry once.  The intention is more clear and it's less likely you'll make mistakes that involve mismatched geometry.
+1. Model specification is more concise - geometry is only specified once.  The intention is more clear and mistakes involving mismatched geometry are less likely.
 
 2. Renderers that support sprite depth can avoid duplicate face culling checks.  Both faces can be checked at the same time. (JMX quads are baked into Mesh objects, and cull face is a per-quad property in meshes.)
 
