@@ -1,8 +1,8 @@
-Welcome to the JMX wiki!
+# Welcome to the JMX wiki!
 
 JSON Model Extensions adds support for Fabric Rendering API and FREX features to Minecraft JSON model loading. It can also be configured to load all JSON models as Fabric/FREX meshes, which may offer a modest reduction in memory usage due to more efficient data structures.
 
-Current Features
+## Current Features
 
 * Backwards compatibility with Vanilla model JSONs
 * Alternate texture definitions for each face
@@ -11,5 +11,14 @@ Current Features
 * Material inheritance, similar to other JSON model inheritance
 * Support for separate definition for FREX renderers (useful for shaders)
 * FREX definitions can reference shaders loaded via FREX JSON material loader
+
+## Documentation
+
+* [Intro: JMX for Mod Developers](https://github.com/grondag/json-model-extensions/wiki/JMX-for-Mod-Developers)
+* [Intro: JMX For Resource Packs](https://github.com/grondag/json-model-extensions/wiki/JMX-For-Resource-Packs)
+* [Tutorial: Glowing Ore (WIP)](https://github.com/grondag/json-model-extensions/wiki/JMX-By-Example)
+* [How To: Choose BlendMode for Multi-Sprite Faces](https://github.com/grondag/json-model-extensions/wiki/How-To:-Choose-BlendMode-for-Multi-Sprite-Faces)
+* [Understanding: Multi-Sprite Faces](https://github.com/grondag/json-model-extensions/wiki/Understanding-Multi-Sprite-Faces)
+* [Reference: JMX Specification](https://github.com/grondag/json-model-extensions/wiki/Reference:-JMX-Specification)
 
 See the [Renderosity Wiki](https://github.com/grondag/renderosity/wiki) for more information on rendering with the Fabric tool chain.
