@@ -14,13 +14,15 @@ Layer | Alpha Channel Effect | Use For
 `cutout_mipped` | Sprite pixels with alpha < 0.5 are not rendered. ("cut out") | Faces with visible holes. Use when the visible or clear areas are small (1 pixel) and/or irregular.  This will prevent "moire" effects. 
 `translucent` | Sprite pixels are blended with background to appear translucent. Alpha = 0 is invisible, and alpha = 1 appears fully opaque solid, with values in between appearing more or less opaque. | Stained or cloudy glass, faces that look like fluids, ice, etc.  Has a minor performance penalty - avoid on terrain and primary building blocks.
 
-> **Alpha What?**: For a brief explanation of alpha channel, consult [this article (quora.com)](https://www.quora.com/What-exactly-is-an-alpha-channel-in-an-image).
+## Further Reading
+* **Alpha What?**: For a brief explanation of alpha channel, consult [this article](https://www.quora.com/What-exactly-is-an-alpha-channel-in-an-image). (quora.com)
 
-> **Moire? Mipmap?**: Wikipedia [has the answers](https://en.wikipedia.org/wiki/Mipmap).
+* **Moire? Mipmap?**: Wikipedia [has the answers](https://en.wikipedia.org/wiki/Mipmap).
+
+* **Cutout or translucent sprites look bad?**. Maybe [this will help](http://www.adriancourreges.com/blog/2017/05/09/beware-of-transparent-pixels/). (adriancourreges.com)
 
 # Double-Layer Combinations
 
 JMX also enables faces with two sprites and each sprite can have a different layer.  This is often useful for overlay and partial emissive effects. More information on this feature is available [here](https://github.com/grondag/json-model-extensions/wiki/Understanding:-Multi-Sprite-Faces).
 
 The table below shows which layer combinations work and what they are useful for.
-
