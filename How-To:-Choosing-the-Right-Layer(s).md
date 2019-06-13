@@ -1,0 +1,3 @@
+JMX enables faces with two sprites.  This is often useful for overlay and partial emissive effects. More information on this feature is available [here](https://github.com/grondag/json-model-extensions/wiki/Understanding:-Multi-Sprite-Faces).
+
+Normally, the texture blending mode (solid, cutout, cutout-mipped or translucent) is determined for the entire model by the type of block. JMX, thanks to the Fabric Rendering API, allows each sprite layer in every quad to be assigned a different "blend mode" that overrides the block-level mode.  
