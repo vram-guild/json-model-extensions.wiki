@@ -30,4 +30,4 @@ The table below shows which layer combinations work and what they are useful for
 First Layer | Second Layer | Use For
 --- | --- | ---
 `solid` | `solid` | Useless. The second layer will [Z-fight](https://en.wikipedia.org/wiki/Z-fighting) with the first layer, or the first layer won't be visible at all.
-`solid` | `cutout` or `cutout_mipped` | Only works on Canvas. Will Z-fight with the Indigo default renderer. For best compatibility, use one of the other choices below.
+`solid` | `cutout` or `cutout_mipped` | Avoid in `jmx` material definitions. Renders properly in Canvas but will Z-fight with the Indigo default renderer. Is OK in `frex` material definitions because those will only be used when Canvas is present. 
