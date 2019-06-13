@@ -7,6 +7,8 @@ JMX also enables faces with two sprites and each sprite can have a different lay
 
 Minecraft offers four layers to choose from, described in the table below.
 
+> **Alpha What?**: For a brief explanation of alpha channel, consult [this article (quora.com)](https://www.quora.com/What-exactly-is-an-alpha-channel-in-an-image).
+
 Layer | Alpha Channel Meaning | Use For
 --- | --- | ---
 `solid` | Ignored | Blocks or quads that are fully opaque, with no holes or translucency. 
