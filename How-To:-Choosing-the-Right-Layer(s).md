@@ -9,12 +9,12 @@ JMX also enables faces with two sprites and each sprite can have a different lay
 # Layer Choices
 Minecraft offers four layers to choose from, described in the table below.
 
-Layer | Alpha Channel Meaning | Use For
+Layer | Alpha Channel Effect | Use For
 --- | --- | ---
 `solid` | Ignored | Faces that are fully opaque, with no holes or translucency. 
 `cutout` | Sprite pixels with alpha < 0.5 are not rendered. ("cut out") | Faces with visible holes.  The visible and clear areas should ideally be at least 2 pixels wide and have clean lines.
 `cutout_mipped` | Sprite pixels with alpha < 0.5 are not rendered. ("cut out") | Faces with visible holes. Use when the visible or clear areas are small (1 pixel) and/or irregular.  This will prevent "moire" effects. 
-`translucent` | Sprite pixels are blended with background to appear translucent. Alpha = 0 is invisible, and alpha = 1 appears fully opaque solid, with values in between appearing more or less opaque. | Description goes here
+`translucent` | Sprite pixels are blended with background to appear translucent. Alpha = 0 is invisible, and alpha = 1 appears fully opaque solid, with values in between appearing more or less opaque. | Stained or cloudy glass, faces that look like fluids, ice, etc.  Has a minor performance penalty - avoid on terrain and primary building blocks.
 
 > **Alpha What?**: For a brief explanation of alpha channel, consult [this article (quora.com)](https://www.quora.com/What-exactly-is-an-alpha-channel-in-an-image).
 
