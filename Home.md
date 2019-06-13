@@ -14,11 +14,11 @@ JSON Model Extensions adds support for Fabric Rendering API and FREX features to
 
 ## Documentation
 
-* [Intro: JMX for Mod Developers](https://github.com/grondag/json-model-extensions/wiki/JMX-for-Mod-Developers)
-* [Intro: JMX For Resource Packs](https://github.com/grondag/json-model-extensions/wiki/JMX-For-Resource-Packs)
-* [Tutorial: Glowing Ore (WIP)](https://github.com/grondag/json-model-extensions/wiki/JMX-By-Example)
+* [Intro: JMX for Mod Developers](https://github.com/grondag/json-model-extensions/wiki/Intro:-JMX-for-Mod-Developers)
+* [Intro: JMX For Resource Packs](https://github.com/grondag/json-model-extensions/wiki/Intro:-JMX-For-Resource-Packs)
+* [Tutorial: Glowing Ore (WIP)](https://github.com/grondag/json-model-extensions/wiki/Tutorial:-Glowing-Ore)
 * [How To: Choose BlendMode for Multi-Sprite Faces](https://github.com/grondag/json-model-extensions/wiki/How-To:-Choose-BlendMode-for-Multi-Sprite-Faces)
-* [Understanding: Multi-Sprite Faces](https://github.com/grondag/json-model-extensions/wiki/Understanding-Multi-Sprite-Faces)
+* [Understanding: Multi-Sprite Faces](https://github.com/grondag/json-model-extensions/wiki/Understanding:-Multi-Sprite-Faces)
 * [Reference: JMX Specification](https://github.com/grondag/json-model-extensions/wiki/Reference:-JMX-Specification)
 
 See the [Renderosity Wiki](https://github.com/grondag/renderosity/wiki) for more information on rendering with the Fabric tool chain.
