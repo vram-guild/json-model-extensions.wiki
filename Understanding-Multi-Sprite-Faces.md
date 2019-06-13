@@ -37,4 +37,4 @@ Currently there are two workarounds:
 
 1. Avoid this feature and specify multiple faces.  Tag can then be used by quad transforms to reliably identify targets.  However, renderers will not be able to optimize overlay rendering.  (See cautions, below.)
 
-2. Use a material attribute that varies by layers as a signal to the quad transformer.  For example, `disableColorIndex` is often irrelevant and could serve this purpose.  The transformer can change the material value at time of transformation if needed.  This workaround will require special-case handling in the transformer implementation, typically relying on `Frex.isAvailable()`
+2. Use a material attribute that varies by sprite index as a signal to the quad transformer.  For example, `disableColorIndex` is often irrelevant and could serve this purpose.  The transformer can change the material value at time of transformation if needed.  This workaround will require special-case handling in the transformer implementation, typically relying on `Frex.isAvailable()`
