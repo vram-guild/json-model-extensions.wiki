@@ -40,7 +40,7 @@ Currently there are two workarounds:
 2. Use a material attribute that varies by sprite index as a signal to the quad transformer.  For example, `disableColorIndex` is often irrelevant and could serve this purpose.  The transformer can change the material value at time of transformation if needed.  This workaround will require special-case handling in the transformer implementation, typically relying on `Frex.isAvailable()`
 
 # Cautions
-Translucent-layer sprite on top of a solid-layer sprite is the most versatile overlay pattern. However it does create a small amount of overhead on the Indigo default renderer because the translucent sprite must be sorted based on player view position and blended with the solid/cutout layers in a separate pass.
+A translucent-layer sprite on top of a solid-layer sprite is the most versatile overlay pattern. However it does create a small amount of overhead on the Indigo default renderer because the translucent sprite must be sorted based on player view position and blended with the solid/cutout layers in a separate pass.
 
 This overhead is not significant for machine blocks or decorative accent blocks, but translucent overlays could create noticeable lag or FPS drops on older hardware when used in very large numbers.  For example, a PC that struggles to render ice/water biomes or scenes containing a large number of stained glass blocks will also struggle when very many translucent overlay sprites are visible.
 
