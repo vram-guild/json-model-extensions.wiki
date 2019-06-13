@@ -18,7 +18,7 @@ These same effects can be achieved by specifying faces twice. So why have this f
 4. Renderer implementations can avoid the overhead of translucency blending and/or sorting with translucent overlays if the base layer is known to be a solid texture.  Currently, only Canvas does this.
 
 # Limitations
-The Fabric Renderer API allows for the existence of multi-sprite renderers by including a spriteIndex parameter on  methods related to sprites.  However, support for multiple sprites in Indigo is currently disabled.
+The Fabric Renderer API allows for the existence of multi-sprite renderers by including a `spriteIndex` parameter on  methods related to sprites.  However, support for multiple sprites in Indigo is currently disabled.
 
 FREX introduces full support for multiple sprite layers and Canvas currently supports a maximum sprite depth of three. 
 
@@ -38,3 +38,12 @@ Currently there are two workarounds:
 1. Avoid this feature and specify multiple faces.  Tag can then be used by quad transforms to reliably identify targets.  However, renderers will not be able to optimize overlay rendering.  (See cautions, below.)
 
 2. Use a material attribute that varies by sprite index as a signal to the quad transformer.  For example, `disableColorIndex` is often irrelevant and could serve this purpose.  The transformer can change the material value at time of transformation if needed.  This workaround will require special-case handling in the transformer implementation, typically relying on `Frex.isAvailable()`
+
+# Cautions
+Translucent-layer sprite on top of a solid-layer sprite is the most versatile overlay pattern. However it does create a small amount of overhead on the Indigo default renderer because the translucent sprite must be sorted based on player view position and blended with the solid/cutout layers in a separate pass.
+
+This overhead is not significant for machine blocks or decorative accent blocks, but translucent overlays could create noticeable lag or FPS drops on older hardware when used in very large numbers.  For example, a PC that struggles to render ice/water biomes or scenes containing a large number of stained glass blocks will also struggle when very many translucent overlay sprites are visible.
+
+Canvas avoids the need for overlay sorting by blending the sprites in a fragment shader but not all users will want to or be able to use Canvas. A future version of Indigo or another vanilla-based renderer could also optimize by not sorting overlay quads when it is not necessary.
+
+For now, recommenced practices is to avoid using overlays for terrain blocks that occur in large numbers.  Using overlays for ores, machines and decorative accent blocks should generally offer acceptable performance.     
