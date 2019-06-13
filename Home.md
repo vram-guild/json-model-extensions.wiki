@@ -17,7 +17,7 @@ JSON Model Extensions adds support for Fabric Rendering API and FREX features to
 * [Intro: JMX for Mod Developers](https://github.com/grondag/json-model-extensions/wiki/Intro:-JMX-for-Mod-Developers)
 * [Intro: JMX For Resource Packs](https://github.com/grondag/json-model-extensions/wiki/Intro:-JMX-For-Resource-Packs)
 * [Tutorial: Glowing Ore (WIP)](https://github.com/grondag/json-model-extensions/wiki/Tutorial:-Glowing-Ore)
-* [How To: Choose BlendMode for Multi-Sprite Faces](https://github.com/grondag/json-model-extensions/wiki/How-To:-Choose-BlendMode-for-Multi-Sprite-Faces)
+* [How To: Choosing the Right Layer(s)](https://github.com/grondag/json-model-extensions/wiki/How-To:-Choosing-the-Right-Layer(s))
 * [Understanding: Multi-Sprite Faces](https://github.com/grondag/json-model-extensions/wiki/Understanding:-Multi-Sprite-Faces)
 * [Reference: JMX Specification](https://github.com/grondag/json-model-extensions/wiki/Reference:-JMX-Specification)
 
