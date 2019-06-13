@@ -26,3 +26,7 @@ Layer | Alpha Channel Effect | Use For
 JMX also enables faces with two sprites and each sprite can have a different layer.  This is often useful for overlay and partial emissive effects. More information on this feature is available [here](https://github.com/grondag/json-model-extensions/wiki/Understanding:-Multi-Sprite-Faces).
 
 The table below shows which layer combinations work and what they are useful for.
+
+First Layer | Second Layer | Use For
+--- | --- | ---
+`solid` | `solid` | Useless. The second layer will [Z-fight](https://en.wikipedia.org/wiki/Z-fighting) with the first layer, or the first layer won't be visible at all.
