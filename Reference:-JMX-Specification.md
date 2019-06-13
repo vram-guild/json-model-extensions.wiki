@@ -26,7 +26,7 @@ This "override" behavior only applies within the same JSON file.  Texture and ma
 ### Textures
 Textures are included in the `imx` or `frex` elements via the `textures` tag.  Usage of this tag is identical to textures for vanilla model JSON files. However, the textures are only available and applied only when JMX is loaded.
 
-If `imx` and `frex` elements are both present, only one of them will be loaded. If a FREX-compliant renderer is active, the `frex` textures will be used.  Otherwise the textures in the `imx` element will apply.
+If `imx` and `frex` elements are both present, only one of them will be loaded. If a FREX-compliant renderer is active, the `frex` textures will be used.  Otherwise the textures in the `jmx` element will apply.
 
 Note that a vanilla `textures` element at the root level is *not* overriden by the `jmx` and `frex` blocks.  This avoids compatibility problems with parent/child vanilla models that may still depend on the vanilla textures.  For this reason, texture reference names within a block (names that are meant to be used with a # prefix) should be different from their vanilla counterparts. 
 
