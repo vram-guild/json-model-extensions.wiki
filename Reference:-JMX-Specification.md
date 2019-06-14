@@ -65,7 +65,7 @@ Materials can be defined by directly specifying RenderMaterial attributes.
 }
 ```
 
-The material attributes that can be specified are listed below. The <code>-<em>N</em></code> suffix must be `0` or `1` and indicates which sprite layer is affected.  A suffix of `1` is only meaningful when `depth` = 2. If an attribute is omitted, the default value will be used.
+The material attributes that can be specified are listed below. The <code>-<em>N</em></code> suffix must be `0` or `1` and indicates which sprite layer is affected. If an attribute is omitted, the default value will be used.
 
 Attribute Name | Default Value | Description
 --- | --- | ---
@@ -74,7 +74,7 @@ Attribute Name | Default Value | Description
 <code> ambient_occlusion<em>N</em></code> | determined by model | TODO
 <code> diffuse<em>N</em></code> | determined by `shade` attribute | TODO
 <code> colorIndex<em>N</em></code> | true | TODO
-`depth` | 1 | TODO
+`depth` | 2 if any other attribute references layer 1. 1 otherwise. | Only necessary when a double-layer material is needed but no attributes for the second layer are present. A value of 1 is ignored if any other attribute references the second layer.
 
 "frex_preset"
 
