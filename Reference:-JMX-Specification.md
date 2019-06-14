@@ -65,23 +65,17 @@ Materials can be defined by directly specifying RenderMaterial attributes.
 }
 ```
 
-"layer0": "cutout_mipped",
-"layer1": "cutout_mipped",
-"emissive1": true,
-"ambient_occlusion1": false,
-"diffuse1": false
+The material attributes that can be specified are listed below. The <code>-<em>N</em></code> suffix must be `0` or `1` and indicates which sprite layer is affected.  A suffix of `1` is only meaningful when `depth` = 2. If an attribute is omitted, the default value will be used.
+
+Attribute Name | Default Value | Description
+--- | --- | ---
+<code>layer<em>N</em></code> | `solid` | TODO
+<code> emissive<em>N</em></code> | false | TODO
+<code> ambient_occlusion<em>N</em></code> | determined by model | TODO
+<code> diffuse<em>N</em></code> | determined by `shade` attribute | TODO
+<code> colorIndex<em>N</em></code> | true | TODO
+`depth` | 1 | TODO
 
 "frex_preset"
-"ambient_occlusion0"
-"ambient_occlusion1"
-"diffuse0"
-"diffuse1"
-"emissive0"
-"emissive1"
-"colorIndex0"
-"colorIndex1"
-"layer0"
-"layer1"
-"depth"
 
 TO BE CONTINUED...
