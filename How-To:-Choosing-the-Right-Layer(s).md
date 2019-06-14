@@ -23,7 +23,7 @@ Layer | Alpha Channel Effect | Use For
 
 # Double-Layer Combinations
 
-JMX also enables faces with two sprites and each sprite can have a different layer.  This is often useful for overlay and partial emissive effects. More information on this feature is available [here](https://github.com/grondag/json-model-extensions/wiki/Understanding:-Multi-Sprite-Faces).
+JMX enables faces with two sprites and each sprite can have a different layer.  This is useful for overlay and partial emissive effects. More information on this feature is available [here](https://github.com/grondag/json-model-extensions/wiki/Understanding:-Multi-Sprite-Faces).
 
 The table below shows which layer combinations work and what they are useful for.
 
