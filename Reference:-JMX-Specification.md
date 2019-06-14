@@ -37,7 +37,7 @@ Like textures, a `materials` element can occur inside both the `jmx` and `frex` 
 
 A material value can be defined three ways:
 
-#### Parent Material Reference 
+#### Symbolic Material Reference 
 As with textures, materials can reference materials to be defined in a child model, using the `#` prefix.
 
 ```json
@@ -64,5 +64,24 @@ Materials can be defined by directly specifying RenderMaterial attributes.
     }
 }
 ```
+
+"layer0": "cutout_mipped",
+"layer1": "cutout_mipped",
+"emissive1": true,
+"ambient_occlusion1": false,
+"diffuse1": false
+
+"frex_preset"
+"ambient_occlusion0"
+"ambient_occlusion1"
+"diffuse0"
+"diffuse1"
+"emissive0"
+"emissive1"
+"colorIndex0"
+"colorIndex1"
+"layer0"
+"layer1"
+"depth"
 
 TO BE CONTINUED...
