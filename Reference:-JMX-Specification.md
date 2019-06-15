@@ -74,6 +74,7 @@ Attribute Name | Default Value | Description
 <code> ambient_occlusion<em>N</em></code> | determined by model | TODO
 <code> diffuse<em>N</em></code> | determined by `shade` attribute | TODO
 <code> colorIndex<em>N</em></code> | true | TODO
+<code> color<em>N</em></code> | true | TODO
 `depth` | 2 if any other attribute references the second layer. 1 otherwise. | Only necessary when a double-layer material is needed but no attributes for the second layer are present. A value of 1 is ignored if any other attribute references the second layer.
 
 "frex_preset"
