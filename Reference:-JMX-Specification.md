@@ -52,7 +52,7 @@ As with textures, materials can reference materials to be defined in a child mod
 ```
 
 #### Material Properties
-Materials can be defined by directly specifying RenderMaterial attributes. 
+Material attributes can be directly specified within a sub-element.  The name of the sub-element will be used to resolve symbolic material names.
 ```json
 "materials": {
     "jmx_mat_all": {
@@ -76,9 +76,22 @@ Attribute Name | Default Value | Description
 <code> colorIndex<em>N</em></code> | true | When true, sprite color will be affected by the quad's color index. (If the color index is some value other than -1.)
 <code> color<em>N</em></code> | true | Values other than `0xFFFFFFFF` modify the sprite color. The effect is *in addition* to any tinting done via quad color index. Colors must be in ARGB order and can be signed integers or hex values that begin with `0x`.
 `depth` | 2 if any other attribute references the second layer. 1 otherwise. | Only necessary when a double-layer material is needed but no attributes for the second layer are present. A value of 1 is ignored if any other attribute references the second layer.
+`preset` | (none) | See the following section on "Named Materials."
 
 > Technical Note: In the Fabric Renderer API `color` is not an attribute of a render material but is instead part of the quad itself.  JMX represents colors as part of a material so that colors can be included in material inheritance.
-  
-"frex_preset"
+
+#### Named Materials
+```json
+"materials": {
+	"jmx_mat_all": { "preset": "jmx:redstone" }
+	}
+}
+```
+
+The `preset` tag causes JMX to look for a [named render material](https://grondag.github.io/renderosity/fabric-api-javadoc/net/fabricmc/fabric/api/renderer/v1/Renderer.html#registerMaterial-net.minecraft.util.Identifier-net.fabricmc.fabric.api.renderer.v1.material.RenderMaterial-) that is pre-registered by the active Renderer or by another mod.   
+
+If a named material is found, it will override all other material settings except `color`.
+
+Presets are useful for shader-based materials in the Canvas Render.  FREX provides a material loader that can create named, custom shader materials without Java code.  For more information, see: [How To: Create Named Shader Materials with JSON Files](https://github.com/grondag/frex/wiki/How-To:-Create-Named-Shader-Materials-with-JSON-Files)  
 
 TO BE CONTINUED...
