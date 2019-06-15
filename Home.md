@@ -7,7 +7,7 @@ JSON Model Extensions adds support for Fabric Rendering API and FREX features to
 * Backwards compatibility with Vanilla model JSONs
 * Alternate face definitions for Vanilla, Indigo and Canvas (or future FREX renderers)
 * Up to two sprite layers per face
-* Per-layer control of render layer, diffuse shading, ambient occlusion. color and color index
+* Per-sprite control of render layer, diffuse shading, ambient occlusion. color and color index
 * Per-quad tags
 * Material inheritance similar to JSON model texture inheritance
 * FREX definitions can reference shaders loaded via FREX JSON material loader
