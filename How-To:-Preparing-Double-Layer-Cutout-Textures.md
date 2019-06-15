@@ -22,3 +22,12 @@ Modify the alpha layer to isolate the pixels you want to separate by making them
 Recombine the layers into a new texture by choosing Colors/Components/Compose... from the menu.  You should see a popup like the one pictured below. Make sure you are including the alpha layer.
 
 ![](https://github.com/grondag/json-model-extensions/blob/master/assets/howto-cutout/compose-1.png) 
+
+# Step 4: Export First Texture
+Save your first texture as a PNG file by choosing File/Export As... from the menu.  **Important**: Enable the "Save color values for translucent pixels" option as shown below to avoid bleeding or other artifacts where the two textures will meet.
+
+![](https://github.com/grondag/json-model-extensions/blob/master/assets/howto-cutout/save-box.png)
+
+Your saved texture should look something like the one below. The red bits in this example aren't visible because they are fully transparent, but the colors are still stored in the image.
+
+<img src="https://github.com/grondag/json-model-extensions/blob/master/assets/howto-cutout/compose-1-result.png" width="256">
