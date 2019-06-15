@@ -10,7 +10,6 @@ JSON Model Extensions adds support for Fabric Rendering API and FREX features to
 * Per-layer control of render layer, diffuse shading, ambient occlusion. color and color index
 * Per-quad tags
 * Material inheritance similar to JSON model texture inheritance
-* Support for separate definition for FREX renderers (useful for shaders)
 * FREX definitions can reference shaders loaded via FREX JSON material loader
 
 ## Documentation
