@@ -79,7 +79,7 @@ Attribute Name | Default Value | Description
 `tag` | 0 | Can be used to identify quads or carry other information. Useful when the quad is meant to transformed or filtered by a mod.
 `preset` | (none) | See the following section on "Named Materials."
 
-> Technical Note: In the Fabric Renderer API `color` and `tag` are not attributes of a render material but are instead part of the quad itself.  JMX represents colors and tags as part of a material so they can be easily included in material inheritance.
+> **Technical Note**: In the Fabric Renderer API `color` and `tag` are not attributes of a render material but are instead part of the quad itself.  JMX represents colors and tags as part of a material so they can be easily included in material inheritance.
 
 #### Named Materials
 ```json
