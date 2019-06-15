@@ -94,4 +94,31 @@ If a named material is found, it will override all other material settings excep
 
 Presets are useful for shader-based materials in the Canvas Render.  FREX provides a material loader that can create named, custom shader materials without Java code.  For more information, see: [How To: Create Named Shader Materials with JSON Files](https://github.com/grondag/frex/wiki/How-To:-Create-Named-Shader-Materials-with-JSON-Files)  
 
-TO BE CONTINUED...
+### Face Element Extensions
+JMX introduces three new tags that can be included in a model face element. 
+```json
+{
+    "parent": "minecraft:block/block",
+    "elements": [
+        {   "from": [ 0, 0, 0 ],
+            "to": [ 16, 16, 16 ],
+            "faces": {
+                "down":  { "texture": "#down", "cullface": "down", "jmx_tex0": "#jmx_tex_down0", "jmx_tex1": "#jmx_tex_down1", "jmx_material": "#jmx_mat_down" },
+                "up":    { "texture": "#up", "cullface": "up", "jmx_tex0": "#jmx_tex_up0", "jmx_tex1": "#jmx_tex_up1", "jmx_material": "#jmx_mat_up" },
+                "north": { "texture": "#north", "cullface": "north", "jmx_tex0": "#jmx_tex_north0", "jmx_tex1": "#jmx_tex_north1", "jmx_material": "#jmx_mat_north" },
+                "south": { "texture": "#south", "cullface": "south", "jmx_tex0": "#jmx_tex_south0", "jmx_tex1": "#jmx_tex_south1", "jmx_material": "#jmx_mat_south" },
+                "west":  { "texture": "#west", "cullface": "west", "jmx_tex0": "#jmx_tex_west0", "jmx_tex1": "#jmx_tex_west1", "jmx_material": "#jmx_mat_west" },
+                "east":  { "texture": "#east", "cullface": "east", "jmx_tex0": "#jmx_tex_east0", "jmx_tex1": "#jmx_tex_east1", "jmx_material": "#jmx_mat_east" }
+            }
+        }
+    ]
+}
+```
+
+The tags and their meaning are as follows.
+
+Tag | Description
+--- | ---
+`jmx_tex0` | TODO
+`jmx_tex1` | TODO
+`jmx_material ` | TODO
