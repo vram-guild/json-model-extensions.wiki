@@ -69,7 +69,7 @@ The material attributes that can be specified are listed below. The <code>-<em>N
 
 Attribute Name | Default Value | Description
 --- | --- | ---
-<code>layer<em>N</em></code> | `solid` | TODO
+<code>layer<em>N</em></code> | `solid` | Render layer for this sprite. See [Choosing the Right Layer(s)](https://github.com/grondag/json-model-extensions/wiki/How-To:-Choosing-the-Right-Layer(s)) for more info.
 <code> emissive<em>N</em></code> | false | TODO
 <code> ambient_occlusion<em>N</em></code> | determined by model | TODO
 <code> diffuse<em>N</em></code> | determined by `shade` attribute | TODO
