@@ -70,10 +70,10 @@ The material attributes that can be specified are listed below. The <code>-<em>N
 Attribute Name | Default Value | Description
 --- | --- | ---
 <code>layer<em>N</em></code> | `solid` | Render layer for this sprite. See [Choosing the Right Layer(s)](https://github.com/grondag/json-model-extensions/wiki/How-To:-Choosing-the-Right-Layer(s)) for more info.
-<code> emissive<em>N</em></code> | false | TODO
-<code> ambient_occlusion<em>N</em></code> | determined by model | TODO
-<code> diffuse<em>N</em></code> | determined by `shade` attribute | TODO
-<code> colorIndex<em>N</em></code> | true | TODO
+<code> emissive<em>N</em></code> | false | When true, sprite texture and color will be rendered at full brightness.
+<code> ambient_occlusion<em>N</em></code> | determined by model | When true, sprite color will be modified for ambient occlusion shading.
+<code> diffuse<em>N</em></code> | determined by `shade` attribute | When true, sprite color will be modified for diffuse shading.
+<code> colorIndex<em>N</em></code> | true | When true, sprite color will be affected by the quad's color index. (If the color index is some value other than -1.)
 <code> color<em>N</em></code> | true | TODO
 `depth` | 2 if any other attribute references the second layer. 1 otherwise. | Only necessary when a double-layer material is needed but no attributes for the second layer are present. A value of 1 is ignored if any other attribute references the second layer.
 
