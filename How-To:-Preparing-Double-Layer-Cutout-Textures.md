@@ -31,3 +31,13 @@ Save your first texture as a PNG file by choosing File/Export As... from the men
 Your saved texture should look something like the one below. The red bits in this example aren't visible because they are fully transparent, but the colors are still stored in the image.
 
 <img src="https://github.com/grondag/json-model-extensions/blob/master/assets/howto-cutout/compose-1-result.png" width="256">
+
+# Step 5: Invert Alpha Mask
+In the decomposed image, invert the alpha layer by selecting it and choosing Colors/Invert from the menu.  Your mask should now look like this:
+
+![](https://github.com/grondag/json-model-extensions/blob/master/assets/howto-cutout/mask-result-2.png)
+
+# Step 6: Compose and Export Second Texture
+Repeat steps 3 and 4 to save the second, complimentary texture.  It should look like the texture below.
+
+<img src="https://github.com/grondag/json-model-extensions/blob/master/assets/howto-cutout/compose-2-result.png" width="256">
