@@ -1,4 +1,8 @@
-WORK IN PROGRES...
+# Introduction
+
+This article walks you through the process of creating a Redstone Ore block model with glowing bits of ore.  
+
+
 
 ### assets/minecraft/models/block/redstone_ore.json
 ```json
