@@ -24,11 +24,13 @@ JSON Model Extensions adds support for Fabric Rendering API and FREX features to
 
 See the [Renderosity Wiki](https://github.com/grondag/renderosity/wiki) for more information on rendering with the Fabric tool chain.
 
-## Notices
-
+## Known Issues and Other Notices
+* Texture Rotation and UV coordinates for JMX sprites are WIP. They will be available shortly. 
 * JMX require Indigo 0.1.7 from Fabric API 0.3.0+build.185 or higher to work without shaders
 * JMX requires Canvas 0.7.1 (alpha) or higher to work with shaders
 * Required versions of FREX and Fermion libraries are included with JMX
+* The Canvas GLSL library will be completely redone as part of Canvas 0.7. It is recommended that content authors wait for Canvas 0.7 BETA before creating custom shaders.
 
 ## Features in Development
 * Model Transformers
+* Connected Textures
