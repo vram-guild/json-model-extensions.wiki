@@ -89,7 +89,7 @@ Attribute Name | Default Value | Description
 }
 ```
 
-The `preset` tag causes JMX to look for a [named render material](https://grondag.github.io/renderosity/fabric-api-javadoc/net/fabricmc/fabric/api/renderer/v1/Renderer.html#registerMaterial-net.minecraft.util.Identifier-net.fabricmc.fabric.api.renderer.v1.material.RenderMaterial-) that is pre-registered by the active Renderer or by another mod.   
+The `preset` tag causes JMX to look for a [named render material](https://grondag.github.io/renderosity/fabric-api-javadoc/net/fabricmc/fabric/api/renderer/v1/Renderer.html#registerMaterial-net.minecraft.util.Identifier-net.fabricmc.fabric.api.renderer.v1.material.RenderMaterial-) that is pre-registered by the active renderer or by another mod.   
 
 If a named material is found, it will override all other material settings except `color` and `tag`.
 
