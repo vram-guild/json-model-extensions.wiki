@@ -4,4 +4,13 @@
 
 **Solution**: A simple way to accomplish this is by splitting the texture into two separate cutout textures, so that transparent pixels in each texture are solid in the other. 
 
-This article explains how to do this task using [GIMP](https://www.gimp.org).  If you use a different bitmap editor it will probably still be useful to you.  If you have never used GIMP and want to try it, you should probably start [here](https://www.gimp.org/tutorials/).  
+This article explains how to do this task using [GIMP](https://www.gimp.org) version 2.8.  If you use a different bitmap editor this article will probably still be useful to you but the details of each step will be different.  If you have never used GIMP and want to try it, you should probably start [here](https://www.gimp.org/tutorials/).  
+
+This article uses the Minecraft vanilla Redstone Ore texture for the illustrations below.
+
+# Step 1: Decompose Layers
+Open your base texture in GIMP and decompose it into Red, Green, Blue and Alpha layers by choosing Colors/Components/Decompose... from the menu. 
+
+You should have four layers that look something like this:
+
+![](https://github.com/grondag/json-model-extensions/blob/master/assets/howto-cutout/decompose-result.png)
