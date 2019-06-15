@@ -98,3 +98,21 @@ void main()
 # FREX Material
 
 This example relies on the FREX material loader to create a preset material with our shaders.
+
+### assets/jmx/materials/redstone.json
+
+```json
+{
+	"vertexSource": "jmx:shaders/redstone.vert",
+	"fragmentSource": "jmx:shaders/redstone.frag",
+	"layers": [
+		{
+			"disableAo": false,
+			"disableColorIndex": false,
+			"disableDiffuse": false,
+			"blendMode": "solid",
+			"emissive": false
+		}
+	]
+}
+```
