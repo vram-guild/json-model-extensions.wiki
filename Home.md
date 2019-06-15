@@ -13,9 +13,6 @@ JSON Model Extensions adds support for Fabric Rendering API and FREX features to
 * Support for separate definition for FREX renderers (useful for shaders)
 * FREX definitions can reference shaders loaded via FREX JSON material loader
 
-## Features in Development
-* Model Transformers
-
 ## Documentation
 
 * [Intro: JMX for Mod Developers](https://github.com/grondag/json-model-extensions/wiki/Intro:-JMX-for-Mod-Developers)
@@ -27,3 +24,6 @@ JSON Model Extensions adds support for Fabric Rendering API and FREX features to
 * [Reference: JMX Specification](https://github.com/grondag/json-model-extensions/wiki/Reference:-JMX-Specification)
 
 See the [Renderosity Wiki](https://github.com/grondag/renderosity/wiki) for more information on rendering with the Fabric tool chain.
+
+## Features in Development
+* Model Transformers
