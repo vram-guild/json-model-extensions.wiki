@@ -9,8 +9,11 @@ This article explains how to do this task using [GIMP](https://www.gimp.org) ver
 This article uses the Minecraft vanilla Redstone Ore texture for the illustrations below.
 
 # Step 1: Decompose Layers
-Open your base texture in GIMP and decompose it into Red, Green, Blue and Alpha layers by choosing Colors/Components/Decompose... from the menu. 
-
-You should have four layers that look something like this:
+Open your base texture in GIMP and decompose it into Red, Green, Blue and Alpha layers by choosing Colors/Components/Decompose... from the menu. You should have four layers that look something like this:
 
 ![](https://github.com/grondag/json-model-extensions/blob/master/assets/howto-cutout/decompose-result.png)
+
+# Step 2: Modify Alpha Mask
+Modify the alpha layer to isolate the pixels you want to separate by making them black.  Your alpha layer should now look something like this:
+
+![](https://github.com/grondag/json-model-extensions/blob/master/assets/howto-cutout/mask-result-1.png)
