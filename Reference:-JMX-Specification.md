@@ -77,6 +77,8 @@ Attribute Name | Default Value | Description
 <code> color<em>N</em></code> | true | Values other than `0xFFFFFFFF` modify the sprite color. The effect is *in addition* to any tinting done via quad color index. Colors must be in ARGB order and can be signed integers or hex values that begin with `0x`.
 `depth` | 2 if any other attribute references the second layer. 1 otherwise. | Only necessary when a double-layer material is needed but no attributes for the second layer are present. A value of 1 is ignored if any other attribute references the second layer.
 
+> Technical Note: In the Fabric Renderer API `color` is not an attribute of a render material but is instead part of the quad itself.  JMX represents colors as part of a material so that colors can be included in material inheritance.
+  
 "frex_preset"
 
 TO BE CONTINUED...
