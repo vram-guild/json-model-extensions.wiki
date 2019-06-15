@@ -1,8 +1,21 @@
 # Introduction
 
-This article walks you through the process of creating a Redstone Ore block model with glowing bits of ore.  
+This article provides example code for a Redstone Ore block model with glowing bits of ore.  It include optional shaders that activate when the Canvas renderer (or another, future FREX renderer) is active.
 
 
+# Textures
+The non-shader model relies on double-layer cutout textures. They can be created using the technique described in [How To: Preparing Double-Layer Cutout Textures](https://github.com/grondag/json-model-extensions/wiki/How-To:-Preparing-Double-Layer-Cutout-Textures)
+
+For the shader-based model, a single texture is used with the ore parts made translucent as a signal for the renderer to make them emissive and animate them.
+
+The textures used for this example can be found here: https://github.com/grondag/json-model-extensions/tree/master/testpack/assets/jmx/textures/block
+
+
+# Model
+
+Only a single model file is required.  It inherits from the `jmx_cube_all` model provided with JMX. The parent model is like the vanilla Minecraft model `cube_all` except it contains tags for JMX extensions.
+
+This model, plus the textures, are the only assets necessary to create an enhanced model that works with Indigo.
 
 ### assets/minecraft/models/block/redstone_ore.json
 ```json
@@ -34,9 +47,54 @@ This article walks you through the process of creating a Redstone Ore block mode
 	        "jmx_tex_all1": null
 	    },
 	    "materials": {
-	    	"jmx_mat_all": { "frex_preset": "jmx:redstone" }
+	    	"jmx_mat_all": { "preset": "jmx:redstone" }
 	    	}
 	    }
     }
 }
 ```
+
+# Canvas Shaders
+
+**IMPORTANT:** These examples will break in the near future due to upcoming improvements to the Canvas GLSL library.  They are provided to demonstrate the technique but it is recommended that content authors wait for Canvas 0.7 BETA before creating custom shaders.
+
+### assets/jmx/shaders/redstone.vert
+
+```glsl
+#version 120
+
+varying vec2 v_noise_uv;
+
+void main()
+{
+    v_noise_uv = uv(gl_Vertex.xyz, in_normal_ao.xyz);
+    setupVertex();
+}
+```
+
+### assets/jmx/shaders/redstone.frag
+
+```glsl
+#version 120
+
+varying vec2 v_noise_uv;
+
+void main()
+{
+    vec4 color = texture2D(u_textures, v_texcoord_0);
+    float noise = tnoise(v_noise_uv * 64, u_time);
+    if(color.a == 0.0) {
+        color = vec4(color.r * (0.5 + 0.5 * noise), 0.0, 0.0, 1.0);
+    } else {
+        color = diffuseColor();
+        if(noise > 0.95) {
+            color = vec4(min(1.0, color.r + (noise - 0.95) * 10.0), color.gba);
+        }
+    }
+    gl_FragColor = fog(color);
+}
+```
+
+# FREX Material
+
+This example relies on the FREX material loader to create a preset material with our shaders.
