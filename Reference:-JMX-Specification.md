@@ -97,6 +97,7 @@ Presets are useful for shader-based materials in the Canvas Render.  FREX provid
 
 ### Face Element Extensions
 JMX introduces three new tags that can be included in a model face element. 
+
 ```json
 {
     "parent": "minecraft:block/block",
@@ -116,10 +117,10 @@ JMX introduces three new tags that can be included in a model face element.
 }
 ```
 
-The tags and their meaning are as follows.
+The tags and their meaning are as follows. A <code>-<em>N</em></code> suffix must be `0` or `1` and indicates which sprite layer is affected. 
 
 Tag | Description
 --- | ---
-`jmx_tex0` | TODO
-`jmx_tex1` | TODO
+<code>jmx_tex<em>N</em></code> | TODO
+<code>jmx_uv_rot<em>N</em></code> | TODO
 `jmx_material ` | TODO
