@@ -74,7 +74,7 @@ Attribute Name | Default Value | Description
 <code> ambient_occlusion<em>N</em></code> | determined by model | When true, sprite color will be modified for ambient occlusion shading.
 <code> diffuse<em>N</em></code> | determined by `shade` attribute | When true, sprite color will be modified for diffuse shading.
 <code> colorIndex<em>N</em></code> | true | When true, sprite color will be affected by the quad's color index. (If the color index is some value other than -1.)
-<code> color<em>N</em></code> | true | TODO
+<code> color<em>N</em></code> | true | Values other than `0xFFFFFFFF` modify the sprite color. The effect is *in addition* to any tinting done via quad color index. Colors must be in ARGB order and can be signed integers or hex values that begin with `0x`.
 `depth` | 2 if any other attribute references the second layer. 1 otherwise. | Only necessary when a double-layer material is needed but no attributes for the second layer are present. A value of 1 is ignored if any other attribute references the second layer.
 
 "frex_preset"
