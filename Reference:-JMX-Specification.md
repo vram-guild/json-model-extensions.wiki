@@ -28,7 +28,7 @@ Textures are included in the `jmx` or `frex` elements via the `textures` tag.  U
 
 If `jmx` and `frex` elements are both present, only one of them will be loaded. If a FREX-compliant renderer is active, the `frex` textures will be used.  Otherwise the textures in the `jmx` element will apply.
 
-Note that a vanilla `textures` element at the root level is *not* overriden by the `jmx` and `frex` blocks.  This avoids compatibility problems with parent/child vanilla models that may still depend on the vanilla textures.  For this reason, texture reference names within a block (names that are meant to be used with a # prefix) should be different from their vanilla counterparts. 
+Note that a vanilla `textures` element at the root level is *not* overriden by the `jmx` and `frex` blocks.  This avoids compatibility problems with parent/child vanilla models that may still depend on the vanilla textures.  For this reason, texture variable names within a block (names that are meant to be used with a # prefix) should be different from their vanilla counterparts. 
 
 ### Materials
 Materials operate much like textures, but instead define a [RenderMaterial](https://grondag.github.io/renderosity/fabric-api-javadoc/net/fabricmc/fabric/api/renderer/v1/material/RenderMaterial.html) to be associated with one or more faces.
@@ -37,8 +37,8 @@ Like textures, a `materials` element can occur inside both the `jmx` and `frex` 
 
 A material value can be defined three ways:
 
-#### Symbolic Material Reference 
-As with textures, materials can reference materials to be defined in a child model, using the `#` prefix.
+#### Material Variable Reference 
+As with textures, materials can reference material variables to be defined in a child model, using the `#` prefix.
 
 ```json
 "materials": {
@@ -117,10 +117,10 @@ JMX introduces three new tags that can be included in a model face element.
 }
 ```
 
-The tags and their meaning are as follows. A <code>-<em>N</em></code> suffix must be `0` or `1` and indicates which sprite layer is affected. 
+The tags and their meaning are as follows. An <code>-<em>N</em></code> suffix must be `0` or `1` and indicates which sprite layer is affected. 
 
 Tag | Description
 --- | ---
-<code>jmx_tex<em>N</em></code> | TODO
+<code>jmx_tex<em>N</em></code> | Reference to a texture variable defined in a `textures` element. Must be prefixed with a `#`.
 <code>jmx_uv_rot<em>N</em></code> | TODO
 `jmx_material ` | TODO
