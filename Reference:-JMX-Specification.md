@@ -14,7 +14,7 @@ The `frex` root-level tag defines textures and materials that should be used whe
 
 A `frex` block allows models to use different textures and material properties when shaders are available.  Such models should still define a still-enhanced-but-without-shaders appearance in the `jmx` block to be used when shaders aren't available.
 
-This "override" behavior only applies within the same JSON file.  Texture and material names within the `frex` block can reference texture and material names provided via `imx` blocks in other JSON model files (or even vanilla models for texture names.)
+This "override" behavior only applies within the same JSON file.  Texture and material names within the `frex` block can reference texture and material names provided via `jmx` blocks in other JSON model files (or even vanilla models for texture names.)
 
 ```json
 "frex": {
@@ -117,10 +117,11 @@ JMX introduces three new tags that can be included in a model face element.
 }
 ```
 
-The tags and their meaning are as follows. An <code>-<em>N</em></code> suffix must be `0` or `1` and indicates which sprite layer is affected. 
+The tags and their meaning are as follows. 
 
 Tag | Description
 --- | ---
-<code>jmx_tex<em>N</em></code> | Reference to a texture variable defined in a `textures` element. Must be prefixed with a `#`.
+`jmx_tex0` | Reference to a texture variable defined in a `textures` element. Must be prefixed with a `#`. Will be used for the first sprite layer if present. If not present, the vanilla `texture` attribute will be used instead.
+`jmx_tex1` | <p>Reference to a texture variable defined in a `textures` element. Must be prefixed with a `#`. Will be used for the second sprite layer and *must* be present if the quad material has two sprite layers. If not present, the quad will have the "missing" texture.</p><p>Set to `null` to quiet errors for missing textures when using parent JMX models that define both textures but only the first is needed.</p> 
 <code>jmx_uv_rot<em>N</em></code> | TODO
 `jmx_material ` | TODO
