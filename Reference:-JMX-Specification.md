@@ -96,7 +96,7 @@ If a named material is found, it will override all other material settings excep
 Presets are useful for shader-based materials in the Canvas Render.  FREX provides a material loader that can create named, custom shader materials without Java code.  For more information, see: [How To: Create Named Shader Materials with JSON Files](https://github.com/grondag/frex/wiki/How-To:-Create-Named-Shader-Materials-with-JSON-Files)  
 
 ### Face Element Extensions
-JMX introduces three new tags that can be included in a model face element. 
+JMX introduces new tags that can be included in a model face element. 
 
 ```json
 {
