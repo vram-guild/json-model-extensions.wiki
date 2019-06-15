@@ -17,3 +17,8 @@ Open your base texture in GIMP and decompose it into Red, Green, Blue and Alpha 
 Modify the alpha layer to isolate the pixels you want to separate by making them black.  Your alpha layer should now look something like this:
 
 ![](https://github.com/grondag/json-model-extensions/blob/master/assets/howto-cutout/mask-result-1.png)
+
+# Step 3: Recompose First Texture
+Recombine the layers into a new texture by choosing Colors/Components/Compose... from the menu.  You should see a popup like the one pictured below. Make sure you are including the alpha layer.
+
+![](https://github.com/grondag/json-model-extensions/blob/master/assets/howto-cutout/compose-1.png) 
