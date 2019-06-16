@@ -1,6 +1,6 @@
 # Welcome to the JMX wiki!
 
-JSON Model Extensions adds support for Fabric Rendering API and FREX features to Minecraft JSON model loading. It can also be configured to load all JSON models as Fabric/FREX meshes, which may offer a modest reduction in memory usage due to more efficient data structures.
+JSON Model Extensions adds support for Fabric Rendering API and FREX features to Minecraft model loading. It can also be configured to load all JSON models as Fabric/FREX meshes, which may offer a modest reduction in memory usage due to more efficient data structures.
 
 > **Documentation is consistent with [JMX v0.1.4-alpha](https://github.com/grondag/json-model-extensions/releases/download/v0.1.4/jmx-0.1.4+alpha.29.jar).  Earlier versions will not work correctly!**
 
