@@ -25,6 +25,7 @@ JSON Model Extensions adds support for Fabric Rendering API and FREX features to
 * [How To: Preparing Double-Layer Cutout Textures](https://github.com/grondag/json-model-extensions/wiki/How-To:-Preparing-Double-Layer-Cutout-Textures)
 * [Questions & Answers](https://github.com/grondag/json-model-extensions/wiki/Questions-&-Answers)
 * [Reference: JMX Specification](https://github.com/grondag/json-model-extensions/wiki/Reference:-JMX-Specification)
+* [Reference: Parent Model Library](https://github.com/grondag/json-model-extensions/wiki/Reference:-Parent-Model-Library)
 
 See the [Renderosity Wiki](https://github.com/grondag/renderosity/wiki) for more information on rendering with the Fabric tool chain.
 
