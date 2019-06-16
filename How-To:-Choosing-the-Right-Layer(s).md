@@ -19,7 +19,7 @@ Layer | Alpha Channel Effect | Use For
 
 * **Moire? Mipmap?**: Wikipedia [has the answers](https://en.wikipedia.org/wiki/Mipmap).
 
-* **Cutout or translucent sprites look bad?**. Maybe [this will help](http://www.adriancourreges.com/blog/2017/05/09/beware-of-transparent-pixels/). (adriancourreges.com)
+* **Cutout or translucent sprites look bad?** Maybe [this will help](http://www.adriancourreges.com/blog/2017/05/09/beware-of-transparent-pixels/). (adriancourreges.com)
 
 # Double-Layer Combinations
 
