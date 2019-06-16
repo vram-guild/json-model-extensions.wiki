@@ -2,7 +2,7 @@
 
 JSON Model Extensions adds support for Fabric Rendering API and FREX features to Minecraft JSON model loading. It can also be configured to load all JSON models as Fabric/FREX meshes, which may offer a modest reduction in memory usage due to more efficient data structures.
 
-> **Documentation is consistent with [JMX v0.1.3-alpha](https://github.com/grondag/json-model-extensions/releases/download/V0.1.3/jmx-0.1.3+alpha.26.jar).  Earlier versions will not work correctly!**
+> **Documentation is consistent with [JMX v0.1.4-alpha](https://github.com/grondag/json-model-extensions/releases/download/v0.1.4/jmx-0.1.4+alpha.29.jar).  Earlier versions will not work correctly!**
 
 ## Current Features
 
@@ -13,6 +13,7 @@ JSON Model Extensions adds support for Fabric Rendering API and FREX features to
 * Per-quad tags
 * Material inheritance similar to JSON model texture inheritance
 * FREX definitions can reference shaders loaded via FREX JSON material loader
+* Ready-made extended versions of many Vanilla parent models
 
 ## Documentation
 
@@ -28,13 +29,11 @@ JSON Model Extensions adds support for Fabric Rendering API and FREX features to
 See the [Renderosity Wiki](https://github.com/grondag/renderosity/wiki) for more information on rendering with the Fabric tool chain.
 
 ## Known Issues and Other Notices
-* Texture Rotation and UV coordinates for JMX sprites are WIP. They will be available shortly. 
 * JMX requires Indigo 0.1.7 from Fabric API 0.3.0+build.185 or higher to work without shaders.
 * JMX requires Canvas 0.7.1 (alpha) or higher to work with shaders.
 * Required versions of FREX and Fermion libraries are included with JMX.
 * The Canvas GLSL library will be completely redone as part of Canvas 0.7. It is recommended that content authors wait for Canvas 0.7 BETA before creating custom shaders.
 
 ## Features in Development
-* Additional parent models
 * Model Transformers
 * Connected Textures
