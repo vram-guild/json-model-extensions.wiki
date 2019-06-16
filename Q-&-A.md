@@ -1,0 +1,3 @@
+### Can I make wedges or slopes with JMX?
+
+JMX is still limited in the same ways the vanilla JSON models are.  All faces start aligned to a block side and can be rotated only in certain directions.  So while you *could* perhaps make a slope or wedge, you'll probably get better results using the Fabric Rendering API directly, or wait for some of the [other options](https://github.com/grondag/renderosity/wiki/Rendering-Mods-and-Libraries#fabric-rendering-api) to be ready.
