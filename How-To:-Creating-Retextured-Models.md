@@ -34,4 +34,4 @@ public interface RetexturedModelBuilder {
 
 3) Identify the fully-qualified name of all textures used in the template model, including all sub-parts.
 
-4) During your client mod initializer (or in `JmxInitializer.onInitializeJMX` if you are using JMX as a soft dependency) build and register a model for each block/item using `RetexturedModelBuilder`. 
+4) During your client mod initializer (or in `JmxInitializer.onInitializeJMX()` if you are using JMX as a [soft dependency](https://github.com/grondag/json-model-extensions/wiki/Intro:-JMX-for-Mod-Developers#using-jmx-as-an-optional-dependency)) build and register a model for each block/item using `RetexturedModelBuilder`. 
