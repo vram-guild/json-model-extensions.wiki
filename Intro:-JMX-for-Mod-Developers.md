@@ -30,4 +30,9 @@ dependencies {
 
 Note that version is subject to change - look at the repo to find latest.
 
-If your JSON model files include all attributes necessary for vanilla models, then JMX can be an optional dependency for your mod. (Of course, your models will not have enhanced features unless JMX is present.) 
+
+### Using JMX as an Optional Dependency
+
+If your JSON model files include all attributes necessary for vanilla models, then JMX can be an optional dependency for your mod. (Of course, your models will not have enhanced features unless JMX is present.)
+
+To make JMX optional, implement `grondag.jmx.api.JmxInitializer` on a class that is not referenced from any code that will run when JMX is absent.  Then add that class name as a `jmx` entry point in your `fabric.mod.json` file.    See the comments on [JmxInitializer](https://github.com/grondag/json-model-extensions/blob/master/src/main/java/grondag/jmx/api/JmxInitializer.java) for more information.
