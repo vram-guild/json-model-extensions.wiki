@@ -28,4 +28,10 @@ public interface RetexturedModelBuilder {
 
 # Using RetexturedModelBuilder
 
+1) Create and register your blocks/items as you normally would.  
 
+2) Identify a block/item to use as a template that will be retextured.  The template block/item must have the same  properties as the block/item that will use the generated model. This is particularly important for multi-part models - the model logic itself will also be copied and must match for this feature to work correctly. 
+
+3) Identify the fully-qualified name of all textures used in the template model, including all sub-parts.
+
+4) During your client mod initializer (or in `JmxInitializer.onInitializeJMX` if you are using JMX as a soft dependency) build and register a model for each block/item using `RetexturedModelBuilder`. 
