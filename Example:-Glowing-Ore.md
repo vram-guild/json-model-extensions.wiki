@@ -56,7 +56,7 @@ This model, plus the textures, are the only assets necessary to create an enhanc
 
 # Canvas Shaders
 
-**IMPORTANT:** These examples will break in the near future due to upcoming improvements to the Canvas GLSL library.  They are provided to demonstrate the technique but it is recommended that content authors wait for Canvas 0.7 BETA before creating custom shaders.
+**IMPORTANT:** These examples will break in the near future due to upcoming improvements to the Canvas GLSL library.  They are provided to demonstrate the technique but it is recommended that content authors wait for those changes to be added to Canvas 0.7 before creating custom shaders.
 
 ### assets/jmx/shaders/redstone.vert
 
