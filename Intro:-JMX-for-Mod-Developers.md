@@ -21,10 +21,17 @@ And add JMX to your dependencies
 
 ```gradle
 dependencies {
-	// JMX includes FREX
-	modCompile "grondag:jmx:0.2+"
-	// remove next line if you want JMX to be an optional dependency       
-	include "grondag:jmx:0.2+"
+    modCompile "grondag:jmx:0.2+"
+    // remove next line if you want JMX to be an optional dependency       
+    include "grondag:jmx:0.2+"
+
+    // JMX needs FREX and Fermion
+    // remove these includes also if you want JMX to be optional
+    modImplementation "grondag:fermion:0.6+"
+    include "grondag:fermion:0.6+"
+	
+    modImplementation "grondag:frex:0.7+"
+    include "grondag:frex:0.7.+"  
 }
 ```
 
