@@ -25,13 +25,14 @@ dependencies {
     // remove next line if you want JMX to be an optional dependency       
     include "grondag:jmx:0.2+"
 
-    // JMX needs FREX and Fermion
-    // remove these includes also if you want JMX to be optional
-    modImplementation "grondag:fermion:0.6+"
-    include "grondag:fermion:0.6+"
-	
-    modImplementation "grondag:frex:0.7+"
-    include "grondag:frex:0.7.+"  
+    // JMX needs FREX and Fermion and these are included in the JMX Maven JAR
+    // so you *shouldn't* need to include them directly.  However, if for some
+    // reason that doesn't work, you can include them with the following entries.
+
+    // modImplementation "grondag:fermion:0.6+"
+    // include "grondag:fermion:0.6+"
+    // modImplementation "grondag:frex:0.7+"
+    // include "grondag:frex:0.7.+"  
 }
 ```
 
