@@ -24,7 +24,7 @@ dependencies {
   // optional dev env annotation support
   compileOnly "org.apiguardian:apiguardian-api:1.0.0"
   compileOnly "com.google.code.findbugs:jsr305:3.0.2"
-  modImplementation ("grondag:jmx-${project.mc_tag}:${project.jmx_version}.+") { transitive = false}
+  modImplementation ("grondag:jmx-${project.mc_tag}:${project.jmx_version}.+")
   // remove next line if you want JMX to be an optional dependency 
   include "grondag:jmx-${project.mc_tag}:${project.jmx_version}.+"
 }
