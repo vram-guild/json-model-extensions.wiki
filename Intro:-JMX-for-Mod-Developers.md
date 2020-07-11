@@ -2,17 +2,13 @@ Mod Developers can use JMX to create enhanced models for modded blocks and items
 
 ### Adding JMX to the Dev Environment
 
-Add my maven repo to your build.gradle
+Add the maven repo where my libraries live to your build.gradle
 
 ```gradle
 repositories {
     maven {
-    	name = "grondag"
-    	url = "https://grondag-repo.appspot.com"
-    	credentials {
-            username "guest"
-            password ""
-	}
+    	name = "dblsaiko"
+    	url = "https://maven.dblsaiko.net/"
     }
 }
 ```
