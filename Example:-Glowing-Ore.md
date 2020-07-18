@@ -13,43 +13,45 @@ The textures used for this example can be found here: https://github.com/grondag
 
 # Model
 
-Only a single model file is required.  It inherits from the `jmx_cube_all` model provided with JMX. The parent model is like the vanilla Minecraft model `cube_all` except it contains tags for JMX extensions.
+Only a single model file is required.  It inherits from the `2/jmx_cube_all` model provided with JMX. The parent model is like the vanilla Minecraft model `cube_all` except it contains tags for JMX extensions. The 2 indicates that the model supports a sprite depth of 2.
 
 This model, plus the textures, are the only assets necessary to create an enhanced model that works with Indigo.
 
 ### assets/minecraft/models/block/redstone_ore.json
 ```json
 {
-    "parent": "jmx:block/jmx_cube_all",
+    "parent": "jmx:block/2/jmx_cube_all",
     "textures": {
         "all": "minecraft:block/redstone_ore"
     },
     "jmx": {
-	    "textures": {
-	    	"jmx_tex_particle": "minecraft:block/redstone_ore",
-	        "jmx_tex_all0": "jmx:block/stone_ore_mask",
-	        "jmx_tex_all1": "jmx:block/redstone_ore_bits"
-	    },
-	    "materials": {
-	    	"jmx_mat_all": {
-	    		"layer0": "cutout_mipped",
-	    		"layer1": "cutout_mipped",
-	    		"emissive1": true,
-	    		"ambient_occlusion1": false,
-	    		"diffuse1": false
-	    	}
-	    }
+        "textures": {
+            "jmx_tex_particle": "minecraft:block/redstone_ore",
+            "layered_textures": [
+                { "jmx_tex_all": "jmx:block/stone_ore_mask" },
+                { "jmx_tex_all": "jmx:block/redstone_ore_bits" }
+            ]
+        },
+        "materials": {
+            "jmx_mat_all": {
+                "layers": [
+                    { "layer": "cutout_mipped" },
+                    { "layer": "cutout_mipped", "emissive": true, "ambient_occlusion": false, "diffuse": false }
+                ]
+            }
+        }
     },
     "frex": {
-    	"textures": {
-    		"jmx_tex_particle": "minecraft:block/redstone_ore",
-	        "jmx_tex_all0": "jmx:block/redstone_ore_shader",
-	        "jmx_tex_all1": null
-	    },
-	    "materials": {
-	    	"jmx_mat_all": { "preset": "jmx:redstone" }
-	    	}
-	    }
+        "textures": {
+            "jmx_tex_particle": "minecraft:block/redstone_ore",
+            "layered_textures": [
+                { "jmx_tex_all": "jmx:block/redstone_ore_shader" },
+                { "jmx_tex_all": null }
+            ]
+        },
+        "materials": {
+            "jmx_mat_all": { "preset": "jmx:redstone" }
+        }
     }
 }
 ```
