@@ -22,9 +22,9 @@ dependencies {
   // The "fat" suffix causes all bundled dependencies to be included
   include("io.vram:frex-fabric-mc118:6.0.+:fat")
 	
-  modImplementation "io.vram:jmx-mc118:1.22.+"
+  modImplementation "io.vram:jmx-fabric-mc118:1.22.+"
   // remove next line if you want JMX to be an optional dependency 
-  include "io.vram:jmx-mc118:1.22.+"
+  include "io.vram:jmx-fabric-mc118:1.22.+"
 }
 ```
 
